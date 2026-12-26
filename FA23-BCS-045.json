@@ -1,0 +1,103 @@
+{
+  "student_id": "FA23-BCS-045",
+  "name": "MAJID FAROOQ QURESHI",
+  "your_rules": {
+    "1_clean": "Remove these words: the, a, of, to, and, in, for, with, on, by, is, are.",
+    "2_fingerprint": "Every word together with the word two places after it. Example: a b c d gives (a c) and (b d).",
+    "3_score": "1000 x common / (the larger of A and B), rounded down to a whole number",
+    "4_limit": "A pair is flagged if its score is 250 or more"
+  },
+  "your_failure_experiment": "During a job, change the number of helper pods to 0, wait 60 seconds, then change it back to 4.",
+  "your_names": {
+    "master_node": "pdc-fa23-bcs-045-master",
+    "worker_node": "pdc-fa23-bcs-045-worker",
+    "docker_image": "<your Docker Hub user>/pdc-a3-fa23-bcs-045",
+    "github_repo": "pdc-a3-fa23-bcs-045"
+  },
+  "step_by_step": {
+    "seed": 1,
+    "reports": 60,
+    "pair": [30, 39],
+    "fingerprints_in_report_30": 135,
+    "fingerprints_in_report_39": 135,
+    "common": 102,
+    "score": 755
+  },
+  "examples": [
+    {
+      "seed": 1,
+      "reports": 60,
+      "result": {
+        "compared": 1770,
+        "flagged": 6,
+        "top": [
+          [30, 39, 755],
+          [3, 4, 620],
+          [24, 26, 595],
+          [4, 43, 566],
+          [10, 53, 448]
+        ]
+      }
+    },
+    {
+      "seed": 2,
+      "reports": 300,
+      "result": {
+        "compared": 44850,
+        "flagged": 32,
+        "top": [
+          [63, 65, 833],
+          [232, 282, 797],
+          [2, 79, 737],
+          [96, 102, 708],
+          [5, 8, 668]
+        ]
+      }
+    },
+    {
+      "seed": 3,
+      "reports": 600,
+      "result": {
+        "compared": 179700,
+        "flagged": 34,
+        "top": [
+          [4, 6, 820],
+          [107, 182, 735],
+          [87, 350, 728],
+          [17, 100, 646],
+          [267, 330, 628]
+        ]
+      }
+    },
+    {
+      "seed": 4,
+      "reports": 1500,
+      "result": {
+        "compared": 1124250,
+        "flagged": 127,
+        "top": [
+          [47, 1245, 815],
+          [455, 1185, 812],
+          [953, 1384, 812],
+          [1109, 1423, 812],
+          [52, 71, 800]
+        ]
+      }
+    },
+    {
+      "seed": 5,
+      "reports": 3000,
+      "result": {
+        "compared": 4498500,
+        "flagged": 264,
+        "top": [
+          [286, 2077, 925],
+          [1551, 1692, 853],
+          [2338, 2919, 841],
+          [3, 60, 830],
+          [735, 2198, 823]
+        ]
+      }
+    }
+  ]
+}

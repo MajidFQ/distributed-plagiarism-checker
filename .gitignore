@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+*.sqlite*
+access.txt
+.aws/
+.ssh/
+.kube/
+.env*
+*.pem
+*.key
+*.kubeconfig
+kubeconfig*
+*.db
+*.crt
+*token*
