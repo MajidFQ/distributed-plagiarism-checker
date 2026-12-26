@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 217" width="1030" height="217" role="img" aria-label="Dashboard calls the checker service. The coordinator on the master stores progress in SQLite. Helpers on both nodes poll the service and return answers.">
+<defs>
+ <marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#238378"/></marker>
+ <style>text{font:15px Lato,Arial,sans-serif;fill:#143345;text-anchor:middle}.title{font-size:17px;font-weight:650}.small{font-size:13px;fill:#416077}.line{stroke:#238378;stroke-width:2;fill:none;marker-end:url(#tip)}.two{marker-start:url(#tip)}.white{fill:white}</style>
+</defs>
+<rect width="1030" height="217" rx="12" fill="#f2f6f9"/>
+<rect x="391" y="9" width="403" height="199" fill="#d9ecea" rx="10"/>
+<rect x="807" y="9" width="210" height="199" fill="#dfe8f3" rx="10"/>
+<text class="title" x="590" y="34">Master · k3s server</text>
+<text class="title" x="911" y="34">Worker · k3s agent</text>
+<rect x="14" y="52" width="142" height="64" rx="7" fill="white"/>
+<text x="85" y="78" class="title">Dashboard</text><text x="85" y="100" class="small">Submit and poll</text>
+<rect x="202" y="52" width="151" height="64" rx="7" fill="#12344a"/>
+<text x="277" y="78" class="title white">checker</text><text x="277" y="100" class="small white">Service · 8000</text>
+<rect x="412" y="52" width="177" height="64" rx="7" fill="#126f66"/>
+<text x="500" y="78" class="title white">Coordinator</text><text x="500" y="100" class="small white">Flask · 1 replica</text>
+<rect x="635" y="52" width="143" height="64" rx="7" fill="white"/>
+<text x="707" y="78" class="title">SQLite</text><text x="707" y="100" class="small">1 GiB local PVC</text>
+<rect x="501" y="141" width="187" height="54" rx="7" fill="white"/>
+<rect x="820" y="141" width="183" height="54" rx="7" fill="white"/>
+<text x="595" y="163" class="title">2 helpers</text><text x="595" y="183" class="small">500m limit each</text>
+<text x="912" y="163" class="title">2 helpers</text><text x="912" y="183" class="small">500m limit each</text>
+<path d="M156 84H201M353 84H411M589 84H634" class="line"/>
+<path d="M277 117V168H500" class="line two"/>
+<path d="M277 169V203H911V195" class="line"/>
+<text class="small" x="129" y="161">Helpers request tasks</text><text class="small" x="129" y="181">and submit results</text>
+</svg>
