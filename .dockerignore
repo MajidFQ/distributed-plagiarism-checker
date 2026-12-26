@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements.txt
+!checker.py
+!coordinator.py
+!helper.py
+!student_kit/
+student_kit/*
+!student_kit/corpus.py
+!student_kit/dashboard.html
